@@ -10,3 +10,5 @@ W tym samym momencie w głównym katalogu programu został utworzony plik config
 
 Po zapisaniu zmian wciskamy przycisk "Reconnect". Jeżeli poprawnie zapisaliśmy konfigurację, to pola do logowania powinny zostać odblokowane.
 
+Jeżeli mimo skonfigurowania pliku config.cfg nie możesz się połączyć sprawdź, czy port `3306` nie jest blokowany.
+
