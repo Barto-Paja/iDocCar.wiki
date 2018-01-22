@@ -1,0 +1,4 @@
+Moduł ten jest pierwszym krokiem w stronę powstania prototypu aplikacji mobilnej iStatCar dedykowanej wyłącznie kierowcom pojazdów, zapewniając jeszcze większą mobilność.
+Aktualnie moduł ten jest dedykowany dla większych flot celem „odciążenia” Administratora systemu od czynności codziennych związanych w pracy z większą flotą w firmie. Dyspozytor ma możliwość wglądu do listy wszystkich pojazdów i kierowców w bazie programu oraz ma uprawnienia do przydzielania pojazdów z bazy między użytkowników bazy.
+
+Z górnego pola kombi wybieramy kierowcę, któremu chcemy przypisać pojazd, natomiast z dolnego pola wybieramy dany pojazd, który nas interesuje. Zmiany zatwierdzamy poprzez kliknięcie pola „Zapisz”. 
