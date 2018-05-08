@@ -1,7 +1,7 @@
 # Gotowe paczki do testowania
 Instalatory\
 [iStatCar-32bit Release](https://drive.google.com/open?id=1bnsKjV0VEkxChL0u5hsTlsagNQH2HMC0)
-
+Ważne: Baza testowa wprowadzona w konfiguracji została wyłączona
 
 ## Spis tresci
 
